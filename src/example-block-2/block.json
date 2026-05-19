@@ -1,0 +1,12 @@
+{
+	"apiVersion": 3,
+	"title": "example-block-2",
+	"name": "placeholder/example-block-2",
+	"category": "widgets",
+	"icon": "smiley",
+	"editorScript": "file:./index.tsx",
+	"attributes": {},
+	"supports": {
+		"html": false
+	}
+}
